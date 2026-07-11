@@ -1,0 +1,18 @@
+# Virtual Environment - This tells Git not to upload unnecessary files like the virtual environment.
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Environment Variables
+.env
